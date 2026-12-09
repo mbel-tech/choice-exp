@@ -1,0 +1,14 @@
+{
+  "upload_type": "software",
+  "title": "choice-exp: analysis code for 'Behavioural and neuroendocrine correlates of swimming exercise choice in juvenile Atlantic salmon'",
+  "creators": [
+    {"name": "Bellio, Martina", "orcid": "0009-0005-5734-0262"}
+  ],
+  "description": "<p>R analysis code and the written record of the analytical decisions behind the article Bellio et al. (2026), Hormones and Behavior 186, 106001. The data are deposited separately on Zenodo (https://doi.org/10.5281/zenodo.22162227).</p>",
+  "license": "MIT",
+  "keywords": ["Atlantic salmon", "swimming exercise", "choice", "animal welfare", "R"],
+  "related_identifiers": [
+    {"identifier": "10.1016/j.yhbeh.2026.106001", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.22162227", "relation": "requires", "scheme": "doi"}
+  ]
+}
