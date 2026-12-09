@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+title: "choice-exp: analysis code for 'Behavioural and neuroendocrine correlates of swimming exercise choice in juvenile Atlantic salmon'"
+message: >-
+  If you use this code, please cite it using the metadata below (the
+  archived Zenodo release of the version you used), and cite the article
+  under preferred-citation.
+type: software
+authors:
+  - family-names: Bellio
+    given-names: Martina
+    orcid: "https://orcid.org/0009-0005-5734-0262"
+license: MIT
+repository-code: "https://github.com/mbel-tech/choice-exp"
+url: "https://github.com/mbel-tech/choice-exp"
+abstract: >-
+  R analysis code and the written record of the analytical decisions behind
+  the article on swimming exercise choice in juvenile Atlantic salmon. The
+  data are deposited separately on Zenodo (10.5281/zenodo.22162227).
+keywords:
+  - Atlantic salmon
+  - swimming exercise
+  - choice
+  - animal welfare
+  - R
+references:
+  - type: data
+    title: "Dataset for Behavioural and neuroendocrine correlates of swimming exercise choice in juvenile Atlantic salmon"
+    authors:
+      - family-names: Bellio
+        given-names: Martina
+      - family-names: Alvarstein
+        given-names: Helle
+      - family-names: Sneddon
+        given-names: Lynne U.
+      - family-names: Newberry
+        given-names: Ruth C.
+      - family-names: Vindas
+        given-names: Marco A.
+    doi: 10.5281/zenodo.22162227
+    year: 2026
+preferred-citation:
+  type: article
+  title: "Behavioural and neuroendocrine correlates of swimming exercise choice in juvenile Atlantic salmon"
+  authors:
+    - family-names: Bellio
+      given-names: Martina
+    - family-names: Alvarstein
+      given-names: Helle
+    - family-names: Sneddon
+      given-names: Lynne U.
+    - family-names: Newberry
+      given-names: Ruth C.
+    - family-names: Vindas
+      given-names: Marco A.
+  journal: "Hormones and Behavior"
+  volume: 186
+  start: 106001
+  year: 2026
+  doi: 10.1016/j.yhbeh.2026.106001

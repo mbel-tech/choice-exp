@@ -237,3 +237,9 @@ The second is the one a stranger can run. It is also genuinely independent of
 fitting hand-written models with hardcoded transforms; the mini-scripts get there
 through AICc random-effect selection and an automatic transform search. Two
 different routes, one deposited file, the same numbers.
+
+## Citing and licence
+
+The code is archived on Zenodo: https://doi.org/10.5281/zenodo.25010119 (all versions). Cite the version you used, and the article above. See [`CITATION.cff`](CITATION.cff).
+
+The code is released under the [MIT licence](LICENSE). The data on Zenodo keep their own licence (CC BY 4.0).
