@@ -1,5 +1,9 @@
 # choice-exp
 
+[![Code DOI](https://img.shields.io/badge/code-10.5281%2Fzenodo.25010119-blue)](https://doi.org/10.5281/zenodo.25010119)
+[![Data DOI](https://img.shields.io/badge/data-10.5281%2Fzenodo.22162227-blue)](https://doi.org/10.5281/zenodo.22162227)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Analysis code for the study of behavioural, neural and physiological correlates
 of swimming-exercise choice in fish.
 
